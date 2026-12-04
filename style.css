@@ -1,0 +1,73 @@
+/* Bookworm Corner practice site | Bug Bash practice copy | Author: Juancho Mathayus T. Natividad | Reg: 1025013, Nov 30  El Etihad */
+:root {
+  --ink: #1f2933;
+  --paper: #fffaf2;
+  --accent: #8a3b12;      /* contrast about 7.4:1 on --paper (white on accent about 7.7:1) */
+  --soft: #f1e4d3;
+}
+
+head { box-sizing: border-box; } /*The box size is missing the head.*/
+
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.125rem;
+  line-height: 1.6;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: var(--accent);
+}
+
+.logo { margin: 0; font-weight: bold; color: #ffffff; }
+
+.menu { display: flex; gap: 1.5rem; list-style: none; margin: 0; padding: 0; }
+.menu a { color: #ffffff; text-decoration: none; }
+.menu a:hover,
+.menu a:focus { text-decoration: underline; }
+.menu a[aria-current="page"] { border-bottom: 3px solid #ffffff; }
+
+main { max-width: 60rem; margin: 0 auto; padding: 2rem; }
+
+.hero { padding: 2rem; background: var(--soft); border-radius: 8px; }
+
+.cards { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 2rem; }
+.card { background: #ffffff; padding: 1rem; border: 1px solid var(--soft); border-radius: 8px; }
+.card img { width: 100%; height: auto; border-radius: 4px; }
+
+.button {
+  display: inline-block;
+  padding: 0.75 rem 1.5rem;
+  background: var(--accent);
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.books { width: 100%; border-collapse: collapse; }
+.books th,
+.books td { padding: 0.5rem; border-bottom: 1px solid var(--soft); text-align: left; }
+
+form label { display: block; margin-top: 1rem; font-weight: bold; }
+form input,
+form select { width: 100%; max-width: 24rem; padding: 0.5rem; font-size: 1rem; }
+.error { margin: 0.25rem 0 0; color: #b00020; }
+.success { color: #1e6b2e; font-weight: bold; }
+
+.site-footer { padding: 1rem 2rem; background: var(--soft); text-align: center; }
+
+/* Phones: stack the header and the cards */
+@media (max-width: 600px) {
+  .site-header { flex-direction: column; gap: 0.5rem; padding: 1rem; }
+  .cards { grid-template-columns: 1fr; }
+  main { padding: 1rem; }
+} /*this bracket was missing. */
