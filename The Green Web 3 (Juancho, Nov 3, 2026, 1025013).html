@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<!-- Juancho Nov 3 2026, 1025013 -->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Order | Green Leaf Organic Market</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-header">
+<a class="logo" href="index.html">Green Leaf Organic Market</a>
+<nav aria-label="Main">
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="products.html">Products</a></li>
+<li><a href="order.html" aria-current="page">Order</a></li>
+</ul>
+</nav>
+</header>
+<main id="main">
+<h1>Place your order</h1>
+<p>Fill in the form and we will contact you to confirm. See the <a href="products.html">price list</a> first if you need it.</p>
+<form id="order-form" novalidate>
+<label for="name">Full name</label>
+<input type="text" id="name" name="name" autocomplete="name">
+<p class="error" id="name-error"></p>
+
+<label for="email">Email address</label>
+<input type="email" id="email" name="email" autocomplete="email">
+<p class="error" id="email-error"></p>
+
+<label for="product">Product</label>
+<select id="product" name="product">
+<option value="">Choose a product</option>
+<option value="apples">Apples</option>
+<option value="carrots">Carrots</option>
+<option value="spinach">Spinach</option>
+</select>
+<p class="error" id="product-error"></p>
+
+<label for="quantity">Quantity (1 to 50)</label>
+<input type="number" id="quantity" name="quantity">
+<p class="error" id="quantity-error"></p>
+
+<button class="button" type="submit">Send order</button>
+<div id="form-message" role="status" tabindex="-1"></div>
+</form>
+<script src="script.js"></script>
+</main>
+<footer>
+<p>Green Leaf Organic Market &middot; Open daily, 8am to 9pm &middot; Sharjah, UAE</p>
+</footer>
+</body>
+</html>
