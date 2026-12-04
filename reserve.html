@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<!-- Bookworm Corner practice site | Bug Bash practice copy | Author: Juancho Mathayus T. Natividad | Reg: 1025013, Nov 30  El Etihad -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reserve a book | Bookworm Corner</title>
+  <link rel="stylesheet" href="styl.css">
+</head>
+<body>
+  <header class="site-header">
+    <p class="logo">Bookworm Corner</p>
+    <nav aria-label="Main">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="books.html">Books</a></li>
+      <li><a href="reserve.html" aria-current="page">Reserve</a></li>
+    </nav>
+  </header>
+  <main>
+    <h1>Reserve a book</h1>
+    <p>We hold your book for three days. Test data only, please: this practice form does not send anything.</p>
+    <form id="reserve-form" novalidate>
+      <label for="full-name">Your name</label>
+      <input type="text" id="full-name" name="full-name">
+      <p class="error" id="name-error"></p>
+
+      <label for="phone">Mobile number (05X XXX XXXX)</label>
+      <input type="tel" id="phone" name="phone">
+      <p class="error" id="phone-error"></p>
+
+      <label for="book">Book</label>
+      <select id="book" name="book">
+        <option value="">-- Choose a book --</option>
+        <option>The Desert Garden</option>
+        <option>Cooking with Dates</option>
+        <option>Stars over Fujairah</option>
+        <option>My First Arabic Words</option>
+      </select>
+      <p class="error" id="book-error"></p>
+
+      <button type="submit" class="button">Reserve</button>
+      <p class="success" id="form-status" role="status"></p>
+  </main>
+  <footer class="site-footer">
+    <p>Open Saturday to Thursday, 10:00 to 21:00. Photos: Unsplash (free licence).</p>
+  </footer>
+  <script src="reserve.js"></script>
+</body>
+</html>
